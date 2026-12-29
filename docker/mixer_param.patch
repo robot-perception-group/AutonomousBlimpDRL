@@ -1,0 +1,13 @@
+diff --git a/RL/rl/rllib_script/test_agent/test_agent.py b/RL/rl/rllib_script/test_agent/test_agent.py
+index f781647..0752b99 100755
+--- a/RL/rl/rllib_script/test_agent/test_agent.py
++++ b/RL/rl/rllib_script/test_agent/test_agent.py
+@@ -65,7 +65,7 @@ env_config.update(
+         "real_experiment": real_experiment,
+         "seed": 123,
+         "duration": duration,
+-        "beta": beta,
++        "mixer_param": (env_config["mixer_param"][0], beta),  # alpha, beta
+         "success_threshhold": trigger_dist,  # [meters]
+     }
+ )
